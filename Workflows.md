@@ -3,6 +3,8 @@
 
 ### Record
 
+**Completely automated**
+
 Select Option 1 in the Main Menu
 
 Thats it! You only need to start the recording in OBS.
@@ -16,9 +18,25 @@ To record you need connection to the OBS Webserver!
 
 ### Thumbnail Generation
 
+**Completely automated**
+
+> [!NOTE]
+> Sometimes you need to rerender a thumbnail. (Wrong Frame etc.)
+> Thats the only thing you need to do. 
+
 ### Audio Fetch
 
+**Completely automated**
+
 ### Audio Fix
+
+**Completely automated**
+
+Audio Fix does:
+1. Lowpass
+2. Highpass
+3. Loudness Normalization
+4. Limiter
 
 ### Audacity
 
@@ -36,14 +54,11 @@ Audio comparing is mostly automated.
 You only need to: 
 - start audio compare
 - change audio volume
-- apply audio volume from memory into the program
+
 
 ### Render
 
-> [!NOTE]
-> Rendering is currently not avaiable because some features like peak normalization cannot be automated without a significant performance impact.
-
-Rendering will moved to resolve again.
+**Completely automated**
 
 #### First Recording
 
