@@ -55,7 +55,6 @@ You only need to:
 - start audio compare
 - change audio volume
 
-
 ### Render
 
 **Completely automated**
