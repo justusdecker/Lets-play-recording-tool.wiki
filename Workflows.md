@@ -20,6 +20,16 @@ To record you need connection to the OBS Webserver!
 
 ### Audio Fix
 
+### Audacity
+
+1. Import
+2. Get Noise Profile
+3. Select Track
+4. Noise Reduction
+5. Do this until all Audios are done
+6. Export all tracks in batch
+7. Answer the lprt filedialog
+
 ### Audio Compare
 
 Audio comparing is mostly automated. 
