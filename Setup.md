@@ -30,10 +30,18 @@ Download & Install [Audacity](https://www.fosshub.com/Audacity-old.html) & the [
 
 > [!WARNING]
 > Currently only Audacity 3.0.0 is supported.
+>
 > Currently only FFMPEG-Audacity 2.2.2 is supported.
+>
 > Other versions might not work as expected!
 
 ### Enabling the Mod-Pipe
 1. Open Audacity
 2. Edit > Settings > Module > enable mod-script-pipe
 3. Reopen Audacity & Reopen LPRT
+
+## Installing the FFMPEG-Audacity Lib
+
+1. Edit > Settings > Libraries > search
+2. Select the `avformat-55.dll` normally located in `C:\Program Files\FFmpeg For Audacity\`. (Only if Audacity does this not automatically)
+3. Reopen Audacity
