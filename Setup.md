@@ -24,3 +24,14 @@ Download & Install from the [OBS Website](https://obsproject.com/de) or use the 
     ```
 11. Now you are ready to go!
 
+## Connecting to Audacity
+### Installation
+Download & Install [Audacity](https://www.fosshub.com/Audacity-old.html)
+
+> [!WARNING]
+> Currently only Audacity 3.0.0 is supported!
+
+### Enabling the Mod-Pipe
+1. Open Audacity
+2. Edit > Settings > Module > enable mod-script-pipe
+3. Reopen Audacity & Reopen LPRT
