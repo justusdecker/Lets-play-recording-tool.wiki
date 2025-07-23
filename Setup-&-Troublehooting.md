@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> All of the programs are needed to make LPRT fully function!
+
 # Setup
 ## Connecting LPRT to OBS
 ### Installation
