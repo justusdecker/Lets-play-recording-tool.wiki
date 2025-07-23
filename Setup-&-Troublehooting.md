@@ -1,3 +1,4 @@
+# Setup
 ## Connecting LPRT to OBS
 ### Installation
 
@@ -51,3 +52,17 @@ Download & Install [Audacity](https://www.fosshub.com/Audacity-old.html) & the [
 
 > [!NOTE]
 > You can skip point `2` if you know how to use Windows-PATH.(This section will be added later!)
+
+# Troubleshooting
+
+## IP changed
+Sometimes your ip changes & LPRT will not recognize these changes.
+You need to manually adjust the ip adress in `{ROOT}obs_settings.json`
+
+## Password wrong
+Simply adjust your `password` in `{ROOT}obs_settings.json`
+> [!IMPORTANT]
+> If you're issue is not listed here, then please create an issue for this.
+
+## Audacity connection is sometimes pure bs
+Trouble while setting up Audacity? Thats a common problem, please create an issue for this.
