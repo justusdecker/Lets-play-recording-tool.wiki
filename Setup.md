@@ -26,10 +26,12 @@ Download & Install from the [OBS Website](https://obsproject.com/de) or use the 
 
 ## Connecting to Audacity
 ### Installation
-Download & Install [Audacity](https://www.fosshub.com/Audacity-old.html)
+Download & Install [Audacity](https://www.fosshub.com/Audacity-old.html) & the [FFMPEG for Audacity lib](https://lame.buanzo.org/)
 
 > [!WARNING]
-> Currently only Audacity 3.0.0 is supported!
+> Currently only Audacity 3.0.0 is supported.
+> Currently only FFMPEG-Audacity 2.2.2 is supported.
+> Other versions might not work as expected!
 
 ### Enabling the Mod-Pipe
 1. Open Audacity
