@@ -40,8 +40,17 @@ Download & Install [Audacity](https://www.fosshub.com/Audacity-old.html) & the [
 2. Edit > Settings > Module > enable mod-script-pipe
 3. Reopen Audacity & Reopen LPRT
 
-## Installing the FFMPEG-Audacity Lib
+### Installing the FFMPEG-Audacity Lib
 
 1. Edit > Settings > Libraries > search
 2. Select the `avformat-55.dll` normally located in `C:\Program Files\FFmpeg For Audacity\`. (Only if Audacity does this not automatically)
 3. Reopen Audacity
+
+## FFMPEG Installation
+
+1. Download a ffmpeg copy in `zip` format from [here](https://www.gyan.dev/ffmpeg/builds/)
+2. Copy `ffmpeg`, `ffplay`, `ffprobe`(currently not needed!) into `C:\Windows\System32`.
+3. Windows will prompt you(Admin privileges). This is normal!
+
+> [!NOTE]
+> You can skip point `2` if you know how to use Windows-PATH.(This section will be added later!)
