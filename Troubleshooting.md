@@ -10,3 +10,6 @@ Simply adjust your `password` in `settings.json`
 ## Known issues
 ### Audio Stuff
 Audio extract, limit, loudness normalize & noise reduce taking ages.
+## Audacity connection is sometimes pure bs
+Trouble while setting up Audacity? Thats a common problem & can be fixed:
+Install: [Audacity 3.0.0](https://www.audacityteam.org/) & [FFMPEG 2.2.2 for Audacity](https://lame.buanzo.org/)
