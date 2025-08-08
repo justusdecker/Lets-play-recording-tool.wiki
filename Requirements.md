@@ -1,15 +1,8 @@
 # Requirements
 
-> [!NOTE]
-> I tested this app only on my own computer.
->
-> More testing comes in the 0.10 update
+Windows 10 & 11
+4x2.5Ghz CPU
+At least 16GB RAM
+Integrated Graphics may work. GTX 1050 upwards recommended
 
-Windows 10 64bit [R9 5900X, 32GB 3200Mhz, GTX 1660 6GB]
-
-> [!IMPORTANT]
-> All of the programs are needed to fully function!
-
-[![FFMPEG](https://img.shields.io/badge/FFMPEG-007808?style=flat-square&logo=ffmpeg&logoColor=ffffff)](https://ffmpeg.org/)
-[![OBS](https://img.shields.io/badge/obsstudio-302E31?style=flat-square&logo=obsstudio&logoColor=ffffff)](https://obsproject.com/de)
-Audacity
+[Programs you need](https://github.com/justusdecker/Lets-play-recording-tool/wiki/Setup-&-Troublehooting)

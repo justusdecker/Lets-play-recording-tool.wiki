@@ -5,16 +5,11 @@
 
 **Completely automated**
 
-Select Option 1 in the Main Menu
+Select the desired lets play
+
+Press **"connect"**
 
 Thats it! You only need to start the recording in OBS.
-
-If you want to quit the recording menu: `STRG + C` in terminal.
-
-> [!CAUTION]
-> `STRG + C` or closing the terminal while you recording can lead to data loss!
-
-To record you need connection to the OBS Webserver!
 
 ### Thumbnail Generation
 
