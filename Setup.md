@@ -14,6 +14,7 @@ Open `lprt.exe`
 ## Connecting LPRT to OBS
 1. Installation
    - Download & Install OBS like you do it with any other program. Get it from the [OBS Website](https://obsproject.com/de) or use the [Steam version](https://store.steampowered.com/app/1905180/OBS_Studio/)
+   - > OBS Version 30 or greater recommended.
 2. Enable the OBS Webserver
    - Open OBS
    - Click on the `tools` dropdown
@@ -48,8 +49,7 @@ Open `lprt.exe`
 1. Installation - Audacity itself
    - Download & Install Audacity like you do it with any other program. (You need to remember the audacity filepath!)
    - Get the 3.0.0 Audacity version from [here](https://www.fosshub.com/Audacity-old.html)
-   -    > [!WARNING]
-        > Currently only Audacity 3.0.0 is supported.
+   -    > Currently only Audacity 3.0.0 is supported.
         > 
         > Other versions might not work as expected!
 2. First startup
@@ -61,8 +61,7 @@ Open `lprt.exe`
     - Restart Audacity for the next step
 3. Installation - FFMPEG for Audacity
     - Download the 2.2.2 version from [here](https://lame.buanzo.org/)
-    -   > [!WARNING]
-        > Currently only FFMPEG-Audacity 2.2.2 is supported.
+    -    > Currently only FFMPEG-Audacity 2.2.2 is supported.
     - Go to Edit > Settings
     - !["like-this"](img/audacity%20to%20settings.PNG)
     - Goto Libraries > search

@@ -1,8 +1,4 @@
 # Requirements
-
-Windows 10 & 11
-4x2.5Ghz CPU
-At least 16GB RAM
-Integrated Graphics may work. GTX 1050 upwards recommended
-
-[Programs you need](https://github.com/justusdecker/Lets-play-recording-tool/wiki/Setup-&-Troublehooting)
+- A brain
+- A computer that can play the games you are recording. Can work on slower system. Recommended specs: A non-potato GPU & at least 16 GB RAM
+- [Programs you need](https://github.com/justusdecker/Lets-play-recording-tool/wiki/Setup)

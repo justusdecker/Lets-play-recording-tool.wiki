@@ -2,6 +2,8 @@
 
 This Wiki is WIP so some information can be async to a current LPRT version.
 
+- HOME
+  - [Setup](Setup.md)
+  - [Requirements](Requirements.md)
+  - [Troubleshooting](Throubleshooting.md)
 
-
-["File Structures"](https://github.com/justusdecker/Lets-play-recording-tool/wiki/File-Structures)
