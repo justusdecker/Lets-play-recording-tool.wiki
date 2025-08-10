@@ -3,58 +3,68 @@
 
 # Setup
 ## Connecting LPRT to OBS
-### Installation
-
-Download & Install from the [OBS Website](https://obsproject.com/de) or use the [Steam version](https://store.steampowered.com/app/1905180/OBS_Studio/)
-
-### Further Steps
-1. Open OBS
-2. Click on the `tools` dropdown
-3. Click on `Websocket Server-Settings`
-4. Activate `Websocket Server`
-6. Activate `authentification`!
-7. Generate a new password
-8. Click on show `Connection information`
-9. Copy `ip`, `port` & `password` into `{ROOT}/obs_settings.json`. Replace your information with the placeholders!
-    ```json
-    {
-        "ip": "{your ip}",
-        "port": "{your port}",
-        "pw": "{your password}",
-        "timeout": 1
-    }
-    ```
+1. Installation
+   - Download & Install OBS like you do it with any other program. Get it from the [OBS Website](https://obsproject.com/de) or use the [Steam version](https://store.steampowered.com/app/1905180/OBS_Studio/)
+2. Enable the OBS Webserver
+   - Open OBS
+   - Click on the `tools` dropdown
+   - Click on `Websocket Server-Settings`
+   - Activate `Websocket Server`
+   - Activate `authentification`!
+   - Generate a new password
+   - Click on show `Connection information`
+   - Update the OBS Settings in LPRT
+   - You can change the settings manually by copy the `ip`, `port` & `password` into `{ROOT}/obs_settings.json`.
+        ```json
+        {
+            "ip": "{your ip}",
+            "port": "{your port}",
+            "pw": "{your password}",
+            "timeout": 1
+        }
+        ```
+3. First Recording
+    - Open LPRT & OBS
+    - Go to the recording page(Did created a lets play? No then you need todo this first! )
+    - Start Recording in OBS
+    - You see your recording time & LPRT will create data for further automation
 
 ## Connecting to Audacity
-### Installation
-Download & Install [Audacity](https://www.fosshub.com/Audacity-old.html) & the [FFMPEG for Audacity lib](https://lame.buanzo.org/)
 
-> [!WARNING]
-> Currently only Audacity 3.0.0 is supported.
->
-> Currently only FFMPEG-Audacity 2.2.2 is supported.
->
-> Other versions might not work as expected!
-
-### Enabling the Mod-Pipe
-1. Open Audacity
-2. Edit > Settings > Module > enable mod-script-pipe
-3. Reopen Audacity & Reopen LPRT
-
-### Installing the FFMPEG-Audacity Lib
-
-1. Edit > Settings > Libraries > search
-2. Select the `avformat-55.dll` normally located in `C:\Program Files\FFmpeg For Audacity\`. (Only if Audacity does this not automatically)
-3. Reopen Audacity
+1. Installation - Audacity itself
+   - Download & Install Audacity like you do it with any other program. (You need to remember the audacity filepath!)
+   - Get the 3.0.0 Audacity version from [here](https://www.fosshub.com/Audacity-old.html)
+   -    > [!WARNING]
+        > Currently only Audacity 3.0.0 is supported.
+        > 
+        > Other versions might not work as expected!
+2. First startup
+    - On the first startup you need to enable the modpipe.
+    - !["like-this"](img/audacity%20to%20settings.PNG)
+    - Go to Edit > Settings
+    - !["like-this"](img/audacity%20settings%20to%20modules.PNG)
+    - Go to Module & enable mod-script-pipe
+    - Restart Audacity for the next step
+3. Installation - FFMPEG for Audacity
+    - Download the 2.2.2 version from [here](https://lame.buanzo.org/)
+    -   > [!WARNING]
+        > Currently only FFMPEG-Audacity 2.2.2 is supported.
+    - Go to Edit > Settings
+    - !["like-this"](img/audacity%20to%20settings.PNG)
+    - Goto Libraries > search
+    - !["like-this"](img/audacity%20ffmpeg.PNG)
+    - A filedialog open up.
+    - Select the `avformat-55.dll` normally located in `C:\Program Files\FFmpeg For Audacity\`. (Only if Audacity does this not automatically)
+    - Restart Audacity
 
 ## FFMPEG Installation
 
-1. Download a ffmpeg copy in `zip` format from [here](https://www.gyan.dev/ffmpeg/builds/)
-2. Copy `ffmpeg`, `ffplay`, `ffprobe`(currently not needed!) into `C:\Windows\System32`.
-3. Windows will prompt you(Admin privileges). This is normal!
+1. Download the `ffmpeg` `zip` file from [this website](https://www.gyan.dev/ffmpeg/builds/).
+2. Copy `ffmpeg`, `ffplay`, `ffprobe`(currently not needed!) into the `lprt root directory` or `C:\Windows\System32`.
 
-> [!NOTE]
-> You can skip point `2` if you know how to use Windows-PATH.(This section will be added later!)
+
+
+
 
 # Troubleshooting
 

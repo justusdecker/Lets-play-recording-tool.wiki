@@ -11,6 +11,8 @@ Press **"connect"**
 
 Thats it! You only need to start the recording in OBS.
 
+You find common problems & solutions [here]()
+
 ### Thumbnail Generation
 
 **Completely automated**
@@ -40,7 +42,7 @@ Audio Fix does:
 3. Select Track
 4. Noise Reduction
 5. Do this until all Audios are done
-6. Export all tracks in batch
+6. Export all tracks in batch ![Settings](img/audacity%20export%20settings.PNG)
 7. Answer the lprt filedialog
 
 ### Audio Compare
@@ -53,11 +55,3 @@ You only need to:
 ### Render
 
 **Completely automated**
-
-#### First Recording
-
-1. Open LPRT & `obs`
-2. In LPRT select option `1`
-3. Start Recording in `obs`
-4. You see your recording time & LPRT will create a new entry in the selected episode
-
