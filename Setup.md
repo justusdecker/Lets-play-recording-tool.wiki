@@ -2,6 +2,15 @@
 > All of the programs are needed to make LPRT fully function!
 
 # Setup
+
+## Installing LPRT
+
+Pretty simple just unpack the `.zip` or `.7z` file into a folder of your choice.
+
+### First Startup
+
+Open `lprt.exe`
+
 ## Connecting LPRT to OBS
 1. Installation
    - Download & Install OBS like you do it with any other program. Get it from the [OBS Website](https://obsproject.com/de) or use the [Steam version](https://store.steampowered.com/app/1905180/OBS_Studio/)
@@ -25,9 +34,14 @@
         ```
 3. First Recording
     - Open LPRT & OBS
-    - Go to the recording page(Did created a lets play? No then you need todo this first! )
+    - Go to the recording page
+    - ![like-this](img/connect%20to%20obs.PNG)
+    - Select a lets play(Nothings shows up? No problem.)
+    - ![like-this](img/select_lp.PNG)
+    - Press the connect button
+    - ![like-this](img/obs%20connected.PNG)
     - Start Recording in OBS
-    - You see your recording time & LPRT will create data for further automation
+    - You see your recording time & LPRT will create data for further automation.
 
 ## Connecting to Audacity
 
@@ -61,21 +75,3 @@
 
 1. Download the `ffmpeg` `zip` file from [this website](https://www.gyan.dev/ffmpeg/builds/).
 2. Copy `ffmpeg`, `ffplay`, `ffprobe`(currently not needed!) into the `lprt root directory` or `C:\Windows\System32`.
-
-
-
-
-
-# Troubleshooting
-
-## IP changed
-Sometimes your ip changes & LPRT will not recognize these changes.
-You need to manually adjust the ip adress in `{ROOT}obs_settings.json`
-
-## Password wrong
-Simply adjust your `password` in `{ROOT}obs_settings.json`
-> [!IMPORTANT]
-> If you're issue is not listed here, then please create an issue for this.
-
-## Audacity connection is sometimes pure bs
-Trouble while setting up Audacity? Thats a common problem, please create an issue for this.
