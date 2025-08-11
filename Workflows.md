@@ -1,7 +1,22 @@
 
-## Workflow (Production)
+# Workflow (Production)
 
-### Record
+## Record
+Select the desired lets play
+
+Press **"connect"**
+
+Start recording in OBS.
+## Thumbnail Generation
+## Audio Fetch
+## Audio Fix
+## Send to Audacity
+## Set title
+## Deploy
+
+
+
+
 
 **Completely automated**
 
@@ -55,3 +70,6 @@ You only need to:
 ### Render
 
 **Completely automated**
+
+
+
