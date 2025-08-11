@@ -7,14 +7,80 @@ Select the desired lets play
 Press **"connect"**
 
 Start recording in OBS.
+
+> [!INFORMATION]
+> **Common Issues**
+>
+> Is OBS open? - If not open OBS!
+> 
+> Did you opened the OBS webserver correctly? - If not [read this](Setup.md#connecting-lprt-to-obs)
+>
+> Did you set the OBS Settings in LPRT: IP, Port & Password? - If not [read this](Setup.md#connecting-lprt-to-obs)
+
+> [!NOTE]
+> 
+> Experiencing other issues? - [Troubleshooting Page](Throubleshooting.md) 
+
 ## Thumbnail Generation
+
+Select the desired lets play & episode range.
+
+press **run**
+
+> [!NOTE]
+>
+> Make sure you have created the [Thumbnail Automation Data](thumbnail_automation_data.md)
+> 
+> Having any trouble? You find here the [Troubleshooting Page](Throubleshooting.md) 
+
 ## Audio Fetch
+
+Select the desired lets play & episode range.
+
+press **run**
+
+> [!NOTE]
+>
+> Make sure the video you want to extract from exists!
+
 ## Audio Fix
+
+Select the desired lets play & episode range.
+
+press **run**
+
+> [!NOTE]
+>
+> Make sure the audio you want to fix exists!
+
 ## Send to Audacity
-## Set title
+
+Select the desired lets play & episode range.
+
+press **run**
+
+> [!INFORMATION]
+> **Common Issues**
+>
+> Is Audacity open? - If not open Audacity!
+>
+> Is the mod-pipe enabled? - If not [read this](Setup.md#connecting-to-audacity)
+
+> [!NOTE]
+>
+> Make sure the audio you want to send exists!
+
+## Compare & Render
+
+## Set Title
+
+Select the desired lets play & episode range.
+
+Set title or take screenshots while preview your video
+
 ## Deploy
 
-
+Select the desired lets play & episode range.
 
 
 
