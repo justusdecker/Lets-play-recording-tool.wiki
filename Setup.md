@@ -15,7 +15,15 @@ Open `lprt.exe`
 1. Installation
    - Download & Install OBS like you do it with any other program. Get it from the [OBS Website](https://obsproject.com/de) or use the [Steam version](https://store.steampowered.com/app/1905180/OBS_Studio/)
    - > OBS Version 30 or greater recommended.
-2. Enable the OBS Webserver
+2. Set your OBS Settings
+   * Go to Settings
+   * Go to Output & set the Output Mode to `Advanced`
+   * [The Encoder Settings](#obs-encoding-options)
+   * [The Recording Settings](#obs-recording-options)
+   * [The Audio Settings](#obs-audio-settings)
+    
+    
+3. Enable the OBS Webserver
    - Open OBS
    - Click on the `tools` dropdown
    - Click on `Websocket Server-Settings`
@@ -33,7 +41,7 @@ Open `lprt.exe`
             "timeout": 1
         }
         ```
-3. First Recording
+4. First Recording
     - Open LPRT & OBS
     - Go to the recording page
     - ![like-this](img/connect%20to%20obs.PNG)
@@ -43,6 +51,61 @@ Open `lprt.exe`
     - ![like-this](img/obs%20connected.PNG)
     - Start Recording in OBS
     - You see your recording time & LPRT will create data for further automation.
+
+## OBS Audio Settings
+
+|setting|value|
+|---|---|
+|Track 1 - Audio Bitrate|192|
+|Track 1 - Name|Mic|
+|Track 2 - Audio Bitrate|192|
+|Track 2 - Name|Desktop|
+|Track 3 - Audio Bitrate|64|
+|Track 3 - Name|Sync|
+
+> [!NOTE]
+> You need at least 2 Tracks for LPRT Automation otherwise some features might not work as expected!
+> Track 1 must be the `MIC` sound & Track 2 must be the `DESKTOP` sound!
+
+## OBS Recording Options
+The are my settings for recording. Feel free to choose your own, if it works!
+
+|setting|value|
+|---|---|
+|Recording Path|**In my case it is** _C:/Users/{*username*}/Videos_|
+|Generate File Name without Space|False|
+|Recording Format|MPEG-4 (.mp4)|
+|Video Encoder|**In my case it is** _NVIDIA NVENC H.264_. You will record via CPU? Then select _x264_|
+|Audio Encoder|FFmpeg AAC|
+|Audio Track|At minimum _1 & 2_. If you want to have a sync track, select: _1, 2 & 3_|
+|Rescale Output|Disabled|
+|Custom Muxer Settings|Empty|
+|Automatic File Splitting|False|
+
+> [!NOTE]
+> In case of BSOD's use MKV as `Recording Format`!
+> You need to remux the Videos manually, only MP4(H264) is supported by LPRT!
+
+> [!NOTE]
+> Only AAC/AC3(AC3 is audacity export only) is supported as audio format!
+
+## OBS Encoding Options
+
+The are my settings for recording. Feel free to choose your own, if it works!
+
+|setting|value|
+|---|---|
+|Rate Control|CBR|
+|Bitrate|10000kbps|
+|Keyframe Interval|0s|
+|Preset|P5:Slow|
+|Tuning|High Quality|
+|Multipass Mode|Two Passes(Quarter Resolution)|
+|Profile|high|
+|Look ahead|True|
+|Pycho Visual Tuning|True|
+|GPU|**the id of your gpu, normally 0**|
+|B-Frames|2|
 
 ## Connecting to Audacity
 
