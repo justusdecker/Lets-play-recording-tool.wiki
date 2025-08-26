@@ -135,5 +135,10 @@ The are my settings for recording. Feel free to choose your own, if it works!
 
 ## FFMPEG Installation
 
-1. Download the `ffmpeg` `zip` file from [this website](https://www.gyan.dev/ffmpeg/builds/).
-2. Copy `ffmpeg`, `ffplay`, `ffprobe`(currently not needed!) into the `lprt root directory` or `C:\Windows\System32`.
+FFMPEG downloads & install automatically
+
+> [!WARNING]
+> The files are from a third-party website!
+
+## Libpng Installation
+Libpng16-16.dll unpacks automatically on app start!
