@@ -1,7 +1,10 @@
 # Troubleshooting
 
 
-
+## IPV6 & IPV4 confusion
+Sometimes OBS shows you the IPV6 instead of the IPV4.
+You need to open `cmd` & type in `ipconfig`
+Look for the IPV4 Address, copy this into LPRT - OBS Settings.
 
 ## IP changed
 Sometimes your ip changes & LPRT will not recognize these changes.
